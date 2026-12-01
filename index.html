@@ -1,0 +1,22 @@
+<!-- Assessment 01: AgentSphere AI SaaS Frontend -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AgentSphere - Multi-Tenant AI Platform</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; background: #f4f6f8; }
+    .card { background: white; padding: 20px; border-radius: 8px; max-width: 600px; margin: auto; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    input, textarea, button { width: 100%; margin-top: 10px; padding: 10px; box-sizing: border-box; }
+    button { background: #2563eb; color: white; border: none; border-radius: 4px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>AgentSphere Studio</h2>
+    <input id="tenantId" placeholder="Tenant ID (e.g., tenant-001)" />
+    <textarea id="prompt" rows="4" placeholder="Enter Agent System Prompt or Query..."></textarea>
+    <button onclick="alert('Agent Execution Triggered!')">Run Agent</button>
+  </div>
+</body>
+</html>
